@@ -7,7 +7,6 @@ if (!window.firebase?.apps?.length && window.firebaseConfig) {
 const auth = firebase.auth();
 const db = firebase.firestore();
 
-import { db, auth } from '../firebase-config.js';
 import { showMessage } from './utils.js';
 
 let currentUser = null;
