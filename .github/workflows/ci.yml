@@ -1,0 +1,22 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+jobs:
+  static-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript syntax
+        run: |
+          for f in $(find . -name '*.js' -not -path './node_modules/*'); do
+            echo "Checking $f"
+            node --check "$f"
+          done
+      - name: Check index.html exists
+        run: test -f index.html
