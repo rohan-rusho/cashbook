@@ -2,6 +2,8 @@
 
 A modern, responsive web application for tracking personal finances with real-time data visualization and comprehensive reporting features.
 
+**Try it live:** https://rohan-rusho.github.io/cashbook/
+
 ## ✨ Features
 
 ### 🏠 **Dashboard**
